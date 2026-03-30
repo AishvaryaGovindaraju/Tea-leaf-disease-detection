@@ -17,21 +17,6 @@ An interpretable and lightweight **pure Machine Learning** system for classifyin
 - 5-fold CV: 89.8% ± 1.1%
 - External validation on 50 Google images: 88% accuracy
 
-📁 Project Structure
-tea_leaf_ieee/
-├── data/                          # Cleaned & balanced images (591 per class)
-├── app.py                         # Streamlit web interface with auto-crop
-├── train_model.py                 # Trains Random Forest model
-├── rebuild_features.py            # Extracts 30 handcrafted features
-├── tea_disease_model.pkl          # Trained model (90.52% accuracy)
-├── X_features.pkl                 # Feature matrix (2955 × 30)
-├── y_labels.pkl                   # Labels
-├── class_names.pkl                # Class names
-├── confusion_matrix_90_52.png     # Confusion matrix
-├── fig5_ablation.png              # Ablation chart
-├── fig7_importance.png            # Feature importance
-└── README.md
-
 🛠️ Technologies
 
 Python 3.12
